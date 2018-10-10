@@ -6,11 +6,17 @@ pip install virtualenv
 ```
 
 ### 安装 [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/index.html)
+```bash
+pip install virtualenvwrapper
+```
+
+编辑 ~/.zshrc 文件，添加下面内容
+> export WORKON_HOME=$HOME/.virtualenvs  
+> export PROJECT_HOME=$HOME/Documents/Project/private/python  
+> source /usr/local/bin/virtualenvwrapper.sh
 
 ### 创建 Python3 开发环境
 ```bash
-mkdir -p ~/Document/projects/python/
-cd ~/projects/python
-virtualenv --python=/usr/local/bin/python3 PYTHON3
-source PYTHON3/bin/activate
+mkvirtualenv --python=python3 PYTHON3
+workon PYTHON3
 ```
