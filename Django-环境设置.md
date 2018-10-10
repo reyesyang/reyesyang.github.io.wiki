@@ -5,6 +5,8 @@ virtualenv 介绍：https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f4
 pip install virtualenv
 ```
 
+### 安装 [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/index.html)
+
 ### 创建 Python3 开发环境
 ```bash
 mkdir -p ~/Document/projects/python/
