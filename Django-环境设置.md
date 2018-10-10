@@ -15,7 +15,8 @@ pip install virtualenvwrapper
 > export PROJECT_HOME=$HOME/Documents/Project/private/python  
 > source /usr/local/bin/virtualenvwrapper.sh
 
-### 创建项目
+### 创建项目，安装 Django
 ```bash
 mkproject --python=python3 mysite
+pip install Django
 ```
