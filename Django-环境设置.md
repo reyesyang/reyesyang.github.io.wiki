@@ -15,8 +15,7 @@ pip install virtualenvwrapper
 > export PROJECT_HOME=$HOME/Documents/Project/private/python  
 > source /usr/local/bin/virtualenvwrapper.sh
 
-### 创建 Python3 开发环境
+### 创建项目
 ```bash
-mkvirtualenv --python=python3 PYTHON3
-workon PYTHON3
+mkproject --python=python3 mysite
 ```
