@@ -10,6 +10,5 @@ pip install virtualenv
 mkdir -p ~/Document/projects/python/
 cd ~/projects/python
 virtualenv --python=/usr/local/bin/python3 PYTHON3
-cd PYTHON3
-source bin/activate
+source PYTHON3/bin/activate
 ```
