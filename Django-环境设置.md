@@ -1,5 +1,9 @@
-### 安装 [virtualenv](https://virtualenv.pypa.io/en/stable/)
+### Install pip
+```bash
+sudo apt install python-pip
+```
 
+### 安装 [virtualenv](https://virtualenv.pypa.io/en/stable/)
 virtualenv 介绍：https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000/001432712108300322c61f256c74803b43bfd65c6f8d0d0000
 ```bash
 pip install virtualenv
@@ -19,4 +23,10 @@ pip install virtualenvwrapper
 ```bash
 mkproject --python=python3 mysite
 pip install Django
+```
+
+### ISSUE
+#### No module named distutils.spawn virtualenv python3
+```bash
+sudo apt-get install python3-distutils
 ```
