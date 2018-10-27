@@ -12,7 +12,7 @@ pip install virtualenvwrapper
 
 编辑 ~/.zshrc 文件，添加下面内容
 > export WORKON_HOME=$HOME/.virtualenvs  
-> export PROJECT_HOME=$HOME/Documents/Project/private/python  
+> export PROJECT_HOME=$HOME/Documents/Project/private/python  # find / -name virtualenvwrapper.sh
 > source /usr/local/bin/virtualenvwrapper.sh
 
 ### 创建项目，安装 Django
