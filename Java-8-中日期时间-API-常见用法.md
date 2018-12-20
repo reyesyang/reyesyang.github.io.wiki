@@ -57,7 +57,7 @@ Month: MAY
 Year: 2014
 ```
 
-### java.time.LocalDate 和 Date 互转
+### java.time.LocalDate 和 java.util.Date 互转
 https://stackoverflow.com/a/33066935/851116
 
 ```java
