@@ -1,6 +1,7 @@
 ### TemporalAdjusters
 https://stackoverflow.com/a/23699152/851116
 https://docs.oracle.com/javase/8/docs/api/java/time/temporal/TemporalAdjusters.html
+https://www.baeldung.com/java-date-to-localdate-and-localdatetime
 
 ```java
 import java.time.DayOfWeek;
