@@ -8,13 +8,19 @@ Code that fails to honor the Catch or Specify Requirement will not compile.
 
 Not all exceptions are subject to the Catch or Specify Requirement. To understand why, we need to look at the three basic categories of exceptions, only one of which is subject to the Requirement.
 
-#### The Three Kinds of Exceptions
+#### The Three Kinds of Exceptions 三种异常
 
 The first kind of exception is the checked exception. These are exceptional conditions that a well-written application should anticipate and recover from. For example, suppose an application prompts a user for an input file name, then opens the file by passing the name to the constructor for java.io.FileReader. Normally, the user provides the name of an existing, readable file, so the construction of the FileReader object succeeds, and the execution of the application proceeds normally. But sometimes the user supplies the name of a nonexistent file, and the constructor throws java.io.FileNotFoundException. A well-written program will catch this exception and notify the user of the mistake, possibly prompting for a corrected file name.
 
+第一种异常是受检异常。这是良好的程序应该提前预防和能后恢复的意外条件，例如程序提示用户输入一个文件名，然后将这个文件名传给 java.io.FileReader 的构造函数来打开这个文件。正常情况下，用户提供的是一个存在的，并且可以读取的文件，所以 FileReader 的构造函数能够成功执行，整个程序也能正常执行。但是当用户提供了一个不存在的文件名称是，构造函数会抛出 java.io.FileNotFoundException。一个好的程序应该捕获这个异常，然后提示用户这个错误，让其修改文件名。
+
 Checked exceptions are subject to the Catch or Specify Requirement. All exceptions are checked exceptions, except for those indicated by Error, RuntimeException, and their subclasses.
 
+受检异常需要捕获或者指定声明。所有的异常都是受检异常，除过 Error，RuntimeException 和他们的子类。
+
 The second kind of exception is the error. These are exceptional conditions that are external to the application, and that the application usually cannot anticipate or recover from. For example, suppose that an application successfully opens a file for input, but is unable to read the file because of a hardware or system malfunction. The unsuccessful read will throw java.io.IOError. An application might choose to catch this exception, in order to notify the user of the problem — but it also might make sense for the program to print a stack trace and exit.
+
+第二种异常是错误。他们是程序外发生的意外情况，程序通常不能预防并且恢复。例如，假设程序已经打开文件准备写入，但是由于硬件或系统故障导致文件不能读取。这时读取文件会抛出 java.io.IOError。程序可能会选择捕获这个异常，这样可以提醒用户这个问题 - 但是程序打印出调用栈后退出也是合理的。
 
 Errors are not subject to the Catch or Specify Requirement. Errors are those exceptions indicated by Error and its subclasses.
 
