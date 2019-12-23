@@ -2,11 +2,20 @@ https://docs.oracle.com/javase/tutorial/essential/exceptions/catchOrDeclare.html
 
 Valid Java programming language code must honor the Catch or Specify Requirement. This means that code that might throw certain exceptions must be enclosed by either of the following:
 
+有效的 Java 代码必须遵守异常捕获或指定的要求。这意味着可能抛出异常的代码必须被下面扩起来：
+
 A try statement that catches the exception. The try must provide a handler for the exception, as described in Catching and Handling Exceptions.
+
+一个捕获异常的 try 语句。这个 try 语句必须提供一个异常的 handler，像 Catching and Handling Exception 章节描述的一样。
+
 A method that specifies that it can throw the exception. The method must provide a throws clause that lists the exception, as described in Specifying the Exceptions Thrown by a Method.
 Code that fails to honor the Catch or Specify Requirement will not compile.
 
+一个声明了会抛出的异常的方法。方法提供一个 throws 语句块列出异常，正如 Specifiying the Exceptions Thrown By a Method 章节描述的一样。违反了捕获或者指定要求的代码将不能编译。
+
 Not all exceptions are subject to the Catch or Specify Requirement. To understand why, we need to look at the three basic categories of exceptions, only one of which is subject to the Requirement.
+
+不是所有的异常都必须捕获或者指定。要搞清楚原因，我们需要先看看这三种类型的异常，只有一种受约束。
 
 #### The Three Kinds of Exceptions 三种异常
 
@@ -36,7 +45,9 @@ Runtime exceptions are not subject to the Catch or Specify Requirement. Runtime 
 
 Errors and runtime exceptions are collectively known as unchecked exceptions.
 
-#### Bypassing Catch or Specify
+错误和运行时异常统称为非受检异常。
+
+#### Bypassing Catch or Specify 绕过异常捕获或指定
 
 Some programmers consider the Catch or Specify Requirement a serious flaw in the exception mechanism and bypass it by using unchecked exceptions in place of checked exceptions. In general, this is not recommended. The section Unchecked Exceptions — The Controversy talks about when it is appropriate to use unchecked exceptions.
 
