@@ -24,9 +24,15 @@ The second kind of exception is the error. These are exceptional conditions that
 
 Errors are not subject to the Catch or Specify Requirement. Errors are those exceptions indicated by Error and its subclasses.
 
+错误不需要捕获或者指定声明。错误是由 Error 以及它的子类表示的异常。
+
 The third kind of exception is the runtime exception. These are exceptional conditions that are internal to the application, and that the application usually cannot anticipate or recover from. These usually indicate programming bugs, such as logic errors or improper use of an API. For example, consider the application described previously that passes a file name to the constructor for FileReader. If a logic error causes a null to be passed to the constructor, the constructor will throw NullPointerException. The application can catch this exception, but it probably makes more sense to eliminate the bug that caused the exception to occur.
 
+第三种异常是运行时异常。它们是程序内部的异常情况，时序通常不能预防或者从中恢复。通常是程序 bug，例如逻辑错误或者 API 使用错误。举例来说，回想下前面说的那个传文件名给 FileReader 构造方法的程序。如果一个逻辑错误导致把 null 传给了构造函数，构造函数就会抛出 NullPointerException。程序当然可以捕获这个异常，但是修复导致这个异常发生的 bug 才是更合适的处理方式。
+
 Runtime exceptions are not subject to the Catch or Specify Requirement. Runtime exceptions are those indicated by RuntimeException and its subclasses.
+
+运行时异常不需要捕获或者指定声明。运行时异常是由 RuntimeException 及它的子类表示的异常。
 
 Errors and runtime exceptions are collectively known as unchecked exceptions.
 
