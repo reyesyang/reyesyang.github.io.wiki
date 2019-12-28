@@ -43,6 +43,10 @@ public class ListOfNumbers {
 
 The first line in boldface is a call to a constructor. The constructor initializes an output stream on a file. If the file cannot be opened, the constructor throws an IOException. The second boldface line is a call to the ArrayList class's get method, which throws an IndexOutOfBoundsException if the value of its argument is too small (less than 0) or too large (more than the number of elements currently contained by the ArrayList).
 
+第一行加粗代码调用了构造函数。构造函数初始化了一个文件的输出流。如果文件不能打开，构造函数会抛出一个 IOException。第二行加粗代码调用了 ArrayList 类的 get 方法，当方法的参数太小（小于0）或者太大（大于数组中的元素个数时），会抛出一个 IndexOutOfBoundsException。
+
 If you try to compile the ListOfNumbers class, the compiler prints an error message about the exception thrown by the FileWriter constructor. However, it does not display an error message about the exception thrown by get. The reason is that the exception thrown by the constructor, IOException, is a checked exception, and the one thrown by the get method, IndexOutOfBoundsException, is an unchecked exception.
+
+如果一尝试编译这个 ListOfNumbers 类，
 
 Now that you're familiar with the ListOfNumbers class and where the exceptions can be thrown within it, you're ready to write exception handlers to catch and handle those exceptions.
