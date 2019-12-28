@@ -47,6 +47,8 @@ The first line in boldface is a call to a constructor. The constructor initializ
 
 If you try to compile the ListOfNumbers class, the compiler prints an error message about the exception thrown by the FileWriter constructor. However, it does not display an error message about the exception thrown by get. The reason is that the exception thrown by the constructor, IOException, is a checked exception, and the one thrown by the get method, IndexOutOfBoundsException, is an unchecked exception.
 
-如果一尝试编译这个 ListOfNumbers 类，
+如果一尝试编译这个 ListOfNumbers 类，编译器会打印出一个错误信息，关于 FileWriter 构造函数抛出的异常。但是，它不会展示过于 get 方法抛出异常的错误信息。原因是构造函数抛出的 IOException 是一个受检异常，而 get 方法抛出的 IndexOutOfBoundsException 是一个非受检异常。
 
 Now that you're familiar with the ListOfNumbers class and where the exceptions can be thrown within it, you're ready to write exception handlers to catch and handle those exceptions.
+
+到这里你应该已经熟悉了 ListOfNumbers 类以及它里面会抛出异常的代码，下面你将使用异常 handlers 来捕获以及处理这些异常。
