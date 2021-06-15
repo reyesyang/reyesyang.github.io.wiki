@@ -62,6 +62,7 @@ $ sudo systemctl status systemd-timesyncd.service
     Tasks: 2 (limit: 4680)
    CGroup: /system.slice/systemd-timesyncd.service
            └─31177 /lib/systemd/systemd-timesyncd
+```
 
 可以看到错误 Connecting to time server 91.189.89.198:123 (ntp.ubuntu.com)。使用 ntpd 替代 timesyncd。
 
