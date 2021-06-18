@@ -225,3 +225,7 @@ $sandbox	300.0
 @kec.Libm	1
 
 ```
+
+当前尝试的方法：
+1. [如何重制 Mac 的 SMC](https://support.apple.com/zh-cn/HT201295)
+2. [重置 Mac 上的 NVRAM 或 PRAM](https://support.apple.com/zh-cn/HT204063)
