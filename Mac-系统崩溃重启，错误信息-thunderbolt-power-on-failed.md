@@ -226,6 +226,19 @@ $sandbox	300.0
 
 ```
 
-当前尝试的方法：
-1. [如何重制 Mac 的 SMC](https://support.apple.com/zh-cn/HT201295)
-2. [重置 Mac 上的 NVRAM 或 PRAM](https://support.apple.com/zh-cn/HT204063)
+## 当前尝试的方法：
+### 移除赛门铁克
+结果：没解决
+
+### 禁用网络中的“雷雳网桥”
+结果：没解决
+
+### 重制 Mac 的 SMC
+[如何重制 Mac 的 SMC](https://support.apple.com/zh-cn/HT201295)
+
+结果：没解决
+
+### 重制 Mac 的 NVRAM 或 PRAM
+[重置 Mac 上的 NVRAM 或 PRAM](https://support.apple.com/zh-cn/HT204063)
+
+结果：观察中
