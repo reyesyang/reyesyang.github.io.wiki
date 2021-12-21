@@ -1,4 +1,5 @@
 https://apple.stackexchange.com/questions/338741/mac-keeps-restarting-with-kernel-panic-upsb-thunderbolt-power-on-failed
+https://www.reddit.com/r/MacOS/comments/eidbdz/16_mbp_catalina_crash_every_day_when_going_or/
 
 Mac keeps restarting with kernel panic “UPSB thunderbolt power on failed”
 
@@ -241,4 +242,4 @@ $sandbox	300.0
 ### 重制 Mac 的 NVRAM 或 PRAM
 [重置 Mac 上的 NVRAM 或 PRAM](https://support.apple.com/zh-cn/HT204063)
 
-结果：观察中
+结果：没解决
