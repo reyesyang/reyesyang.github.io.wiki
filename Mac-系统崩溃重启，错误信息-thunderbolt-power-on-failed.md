@@ -243,3 +243,8 @@ $sandbox	300.0
 [重置 Mac 上的 NVRAM 或 PRAM](https://support.apple.com/zh-cn/HT204063)
 
 结果：没解决
+
+### 重装系统
+[重新安装 macOS](https://support.apple.com/zh-cn/HT204904)
+
+结果：问题解决
